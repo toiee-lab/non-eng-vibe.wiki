@@ -1,22 +1,88 @@
-# これは何？
+# Claude Code 実行環境 テンプレートリポジトリ
 
-- 非エンジニアが、Claude Code で Vibe Coding を開始するための（多分）一番簡単な方法を提供するためのもの
+## 🎯 このテンプレートリポジトリの目的
 
-# どう使うの？
+このテンプレートリポジトリは、**非エンジニアが「Claude Code を実行できる環境」を超簡単に準備する**ためのものです。
 
-- Github Codespace というオンライン上の開発環境（Visual Studio Code + ターミナル）で使う
-- 無料枠では、60時間/月 まで使える（週に3日、4時間使ったとして、3日*4時間*4週 = 48時間）ので、勉強用なら十分かも！
-- それ以上を使いたい場合は、有料（1時間あたり、$0.18。+10時間として、250円ぐらい）
-    - [料金の詳しい情報はこちら](https://docs.github.com/ja/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces)
-    - 2コア以上じゃないと使い物にならないぐらい遅いので、2コア以上の価格です
+従来の複雑な開発環境セットアップを全てスキップして、GitHub Codespaces を使って数クリックで Claude Code が動く環境を構築できます。
 
-# セットアップ方法
+## 🚀 解決される課題
 
-1. [リポジトリのホーム](https://github.com/toiee-lab/non-eng-vibe) の右上の Use this template から、 Create a new repository を選択
-    ![リポジトリを新規作成](https://github.com/user-attachments/assets/83601bb7-acc0-4750-aaaf-1e5ecd9e2ded)
-2. 新しく自分の場所に、リポジトリを作成（名前、説明、プライベート設定 ※Publicでも問題ありません）
-3. その後、新しく作ったリポジトリで、「Code > Codespace > +」で、Codespace を作成
-    ![Codespaceの作成](https://github.com/user-attachments/assets/4e1fee6d-c68a-4379-97a9-afe36798c0b7)
-4. しばらく待つと、開発環境が出来上がる（数分かかります）
-5. ターミナルを新規で起動し、 `claude` とコマンドを打ってください。あとは、指示に従って進めるだけ！
+### Windows ユーザーの課題
+- WSL のインストールと Ubuntu の操作で躓く（PCによっては、そもそもインストールできない時もある）
+- Node.js のバージョン管理、Python のインストールなど複雑な環境構築
+- WSL という仮想環境でのファイルのやり取りで発生する様々な問題
+- 注意事項だらけで挫折必至
 
+### macOS ユーザーの課題
+- Windows ユーザーに比べれば簡単だが、それでも複雑（非エンジニアにとっては）
+- Homebrew、Node.js、Python などの環境構築で何をしているか分からない
+- Xcode のインストールで 10GB 以上の容量を消費
+
+### 🎉 このテンプレートによる解決
+- テンプレートリポジトリから、リポジトリを作成
+- Codespace を作成（マウスで数クリック）
+- **上記の問題を全てスルー！**
+
+## 📋 事前準備
+
+以下のアカウントを作成し、ログインしておいてください：
+
+1. **[GitHub](https://github.com/) アカウント**
+   - [GitHub](https://github.com) でアカウントを作成してログイン
+
+2. **[Claude](https://claude.ai/) アカウント**
+   - [Claude](https://claude.ai) でアカウントを作成してログイン
+   - **Pro プランに入ってください**（API 契約でも良いですが、Pro プランの方が安くなるはずです）
+
+## 🛠️ セットアップ手順
+
+### Step 1: テンプレートリポジトリをコピー
+1. https://github.com/toiee-lab/non-eng-vibe にアクセス
+2. **Use this template**（緑のボタン）をクリック
+3. **Create a new repository** を選択
+
+### Step 2: 新しいリポジトリを作成
+1. リポジトリ名を設定
+2. 説明を入力（任意）
+3. **Private** に設定することを推奨
+4. **Create repository** をクリック
+
+### Step 3: Codespace を作成
+1. 作成したリポジトリで **Code**（緑のボタン）をクリック
+2. **Codespaces** タブを選択
+3. **+** ボタンをクリックして Codespace の作成を開始
+4. しばらく待つ（数分程度）
+
+### Step 4: 完成！
+環境の準備が完了しました 🎉
+
+### Step 5: Claude Code を起動
+1. ブラウザ上で開いている Visual Studio Code でターミナルを開く
+2. `claude` コマンドを実行
+3. 指示に従いながら Claude にログイン（API キーを設定）
+
+## 📚 Codespaces について
+
+### Codespace の管理
+- **一覧表示**: https://github.com/codespaces で自分のスペース一覧を確認
+- **停止**: 使わない時はこまめに停止してください
+  - 上記のページから停止を実行
+  - Visual Studio Code 内でも実行できますが、非エンジニアには難しいかもしれません
+
+### 💡 Tips
+
+- Codespace は使用時間に応じて課金されるため、使わない時は必ず停止しましょう
+- 無料枠は、毎月60時間です。おそらく足りると思いますが、こまめに停止した方が安心です！
+- 超過分は、１時間あたり $0.18 (25円ぐらい) で使えます（総合計70時間使う人は、250円ぐらい） ※ [料金について](https://docs.github.com/ja/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces)
+- 長期間使わない Codespace は削除することをお勧めします（ディスク容量も制限があります）
+
+## 🤝 サポート・質問
+
+- このテンプレートに関する質問や問題があれば、リポジトリの Issues でどうぞ！ ←難しいかもしれないけど、チャレンジ！
+- 非エンジニアの方に限ります💦 プロには不要でしょうし
+
+
+---
+
+**これで Claude Code を使った AI 開発が始められます！** 🚀
