@@ -16,6 +16,7 @@
     ![リポジトリを新規作成](https://github.com/user-attachments/assets/83601bb7-acc0-4750-aaaf-1e5ecd9e2ded)
 2. 新しく自分の場所に、リポジトリを作成（名前、説明、プライベート設定 ※Publicでも問題ありません）
 3. その後、新しく作ったリポジトリで、「Code > Codespace > +」で、Codespace を作成
+    ![Codespaceの作成](https://github.com/user-attachments/assets/4e1fee6d-c68a-4379-97a9-afe36798c0b7)
 4. しばらく待つと、開発環境が出来上がる（数分かかります）
 5. ターミナルを新規で起動し、 `claude` とコマンドを打ってください。あとは、指示に従って進めるだけ！
 
