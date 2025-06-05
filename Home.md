@@ -76,6 +76,7 @@
 - 無料枠は、毎月60時間です。おそらく足りると思いますが、こまめに停止した方が安心です！
 - 超過分は、１時間あたり $0.18 (25円ぐらい) で使えます（総合計70時間使う人は、250円ぐらい） ※ [料金について](https://docs.github.com/ja/billing/managing-billing-for-your-products/managing-billing-for-github-codespaces/about-billing-for-github-codespaces)
 - 長期間使わない Codespace は削除することをお勧めします（ディスク容量も制限があります）
+- claude-tmp というフォルダは、Claude Codeに仕様書や、スクショ、モックアップの画像を渡す際の「ファイル置き場」として使ってください（Gitの対象から外してあるので、ソースコードを保存したときには、除外されます）
 
 ## 🤝 サポート・質問
 
